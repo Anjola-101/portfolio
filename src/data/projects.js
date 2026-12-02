@@ -15,7 +15,7 @@ export const projects = [
     name: "TedXOsogbo",
     desc: "Collaborated to build the official website for TEDxOsogbo — an independently organized TED event in Osogbo, Nigeria, connecting speakers and ideas with the local community.",
     tags: ["React", "TypeScript", "Tailwind", "SEO optimization", "Next.js"],
-    link: "https://tedxosogbo.netlify.app/",
+    link: "https://www.tedxosogbo.com.ng/",
   },
   {
     id: "02",
@@ -76,6 +76,6 @@ export const projects = [
     name: "AI Page Summarizer",
     desc: "Chrome extension (Manifest V3) that extracts content from any webpage and returns a structured AI summary with key insights and estimated reading time.",
     tags: ["TypeScript", "Tailwind", "Claude API"],
-    link: "https://github.com/nifemi2005/AI-summarizer-extension",
+    link: "https://github.com/Anjola-101/AI_Summarizer",
   },
 ];
