@@ -13,8 +13,8 @@ const links = [
   {
     icon: <SiGithub size={16} />,
     label: "GitHub",
-    value: "github.com/nifemi2005",
-    href: "https://github.com/nifemi2005",
+    value: "github.com/Anjola-101",
+    href: "https://github.com/Anjola-101",
   },
   {
     icon: <FaEnvelope size={16} />,
