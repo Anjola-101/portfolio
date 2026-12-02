@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Helmet } from 'react-helmet-async';
 import { projects } from '../data/projects';
 import { motion as Motion } from "framer-motion";
 import { fadeUp, staggerContainer } from "../lib/motion";
@@ -19,6 +20,11 @@ export default function ProjectsPage() {
       animate="show"
       className="py-1"
     >
+      <Helmet>
+        <title>Projects — Temenu Oluwanifemi</title>
+        <meta name="description" content="A collection of frontend projects by Temenu Oluwanifemi, including web apps, dashboards, and a Chrome extension." />
+      </Helmet>
+
       <Motion.div variants={fadeUp}>
         <Link
           to="/"
